@@ -16,12 +16,12 @@ I'm a DevOps/Site-Reliability Engineer who builds high-performance systems and d
 
 | 🌌 Space/Time(spacetime) | 🌡️ Reading | ❄️ Details | 🌅 Night/Day Illumination |
 | :--- | :---: | :--- | :---: |
-| 🌟 **Today** · Nov 29 | **47 F** | 🌦️ Drizzle | `7:34a` / `4:20p` |
-| 🔴 **Monday** · Nov 30 | `53/47 F` | 🌧️ Rain | `7:35a` / `4:20p` |
-| 🟢 **Tuesday** · Dec 1 | `50/45 F` | 🌧️ Rain | `7:36a` / `4:19p` |
+| 🌟 **Today** · Nov 30 | **46 F** | 🌤️ Partly cloudy | `7:35a` / `4:20p` |
+| 🟢 **Tuesday** · Dec 1 | `50/42 F` | 🌧️ Rain | `7:36a` / `4:19p` |
 | ⛄ **Wednesday** · Dec 2 | `47/40 F` | 🌤️ Partly cloudy | `7:38a` / `4:19p` |
-| ☀️ **Sun** | ♐ Sagittarius `7°` | **7th House** · Placidus | `Nov 29 · 4:12 PM PST` |
-| 🌙 **Moon** | ♌ Leo `21°` | **4th House** · 🌗 64% | Last Quarter |
+| 🕯️ **Thursday** · Dec 3 | `44/42 F` | 🌦️ Drizzle | `7:39a` / `4:19p` |
+| ☀️ **Sun** | ♐ Sagittarius `8°` | **3rd House** · Placidus | `Nov 30 · 12:14 AM PST` |
+| 🌙 **Moon** | ♌ Leo `26°` | **12th House** · 🌗 60% | Last Quarter |
 | 🌑 **New Moon** | `Dec 8` | **6th House** ♐ · New cycle, 0% | `4:52p` PST |
 | 🌓 **First Qtr** | `Dec 16` | **8th House** ♓ · Waxing, 50% | `9:43p` PST |
 | 🌕 **Full Moon** | `Dec 23` | **12th House** ♋ · Peak light, 100% | `5:28p` PST |
