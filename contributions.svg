@@ -13,7 +13,7 @@
     </feMerge>
   </filter>
 </defs>
-<text x="8" y="14" fill="#c9d1d9" font-size="10" font-family="sans-serif">GitHub Contributions · past year · 9743 total</text>
+<text x="8" y="14" fill="#c9d1d9" font-size="10" font-family="sans-serif">GitHub Contributions · past year · 9799 total</text>
 <g filter="url(#glow)">
 <polygon points="84,121 96,124 96,127 84,124" fill="#d32f2f" stroke="#164020" stroke-width="0.2"/>
 <polygon points="108,121 96,124 96,127 108,124" fill="#d32f2f" stroke="#164020" stroke-width="0.2"/>
@@ -3084,6 +3084,24 @@
 <polygon points="648,238 660,241 660,244 648,241" fill="#d32f2f" stroke="#164020" stroke-width="0.2"/>
 <polygon points="672,238 660,241 660,244 672,241" fill="#d32f2f" stroke="#164020" stroke-width="0.2"/>
 <polygon points="648,238 660,235 672,238 660,241" fill="#d32f2f" stroke="#164020" stroke-width="0.2"/>
+<polygon points="672,274 684,277 684,280 672,277" fill="#d32f2f" stroke="#164020" stroke-width="0.2"/>
+<polygon points="696,274 684,277 684,280 696,277" fill="#d32f2f" stroke="#164020" stroke-width="0.2"/>
+<polygon points="672,274 684,271 696,274 684,277" fill="#d32f2f" stroke="#164020" stroke-width="0.2"/>
+<polygon points="672,271 684,274 684,277 672,274" fill="#d32f2f" stroke="#164020" stroke-width="0.2"/>
+<polygon points="696,271 684,274 684,277 696,274" fill="#d32f2f" stroke="#164020" stroke-width="0.2"/>
+<polygon points="672,271 684,268 696,271 684,274" fill="#d32f2f" stroke="#164020" stroke-width="0.2"/>
+<polygon points="672,268 684,271 684,274 672,271" fill="#d32f2f" stroke="#164020" stroke-width="0.2"/>
+<polygon points="696,268 684,271 684,274 696,271" fill="#d32f2f" stroke="#164020" stroke-width="0.2"/>
+<polygon points="672,268 684,265 696,268 684,271" fill="#d32f2f" stroke="#164020" stroke-width="0.2"/>
+<polygon points="672,265 684,268 684,271 672,268" fill="#d32f2f" stroke="#164020" stroke-width="0.2"/>
+<polygon points="696,265 684,268 684,271 696,268" fill="#d32f2f" stroke="#164020" stroke-width="0.2"/>
+<polygon points="672,265 684,262 696,265 684,268" fill="#d32f2f" stroke="#164020" stroke-width="0.2"/>
+<polygon points="672,262 684,265 684,268 672,265" fill="#d32f2f" stroke="#164020" stroke-width="0.2"/>
+<polygon points="696,262 684,265 684,268 696,265" fill="#d32f2f" stroke="#164020" stroke-width="0.2"/>
+<polygon points="672,262 684,259 696,262 684,265" fill="#d32f2f" stroke="#164020" stroke-width="0.2"/>
+<polygon points="672,259 684,262 684,265 672,262" fill="#d32f2f" stroke="#164020" stroke-width="0.2"/>
+<polygon points="696,259 684,262 684,265 696,262" fill="#d32f2f" stroke="#164020" stroke-width="0.2"/>
+<polygon points="672,259 684,256 696,259 684,262" fill="#d32f2f" stroke="#164020" stroke-width="0.2"/>
 <polygon points="564,277 576,280 576,283 564,280" fill="#fff176" stroke="#164020" stroke-width="0.2"/>
 <polygon points="588,277 576,280 576,283 588,280" fill="#fff176" stroke="#164020" stroke-width="0.2"/>
 <polygon points="564,277 576,274 588,277 576,280" fill="#fff176" stroke="#164020" stroke-width="0.2"/>
@@ -3319,7 +3337,7 @@
 <polygon points="624,265 612,268 612,271 624,268" fill="#d32f2f" stroke="#164020" stroke-width="0.2"/>
 <polygon points="600,265 612,262 624,265 612,268" fill="#d32f2f" stroke="#164020" stroke-width="0.2"/>
 </g>
-<polyline points="72,115 60,118 48,121 36,124 24,127 12,130" fill="none" stroke="#f85149" stroke-width="1.2"/>
+<polyline points="72,115 60,118 48,121 36,124 24,127" fill="none" stroke="#f85149" stroke-width="1.2"/>
 <text x="69" y="113" fill="#f85149" font-size="11" font-weight="bold" text-anchor="end" font-family="sans-serif">Dec</text>
 <polyline points="132,130 120,133 108,136 96,139 84,142 72,145 60,148" fill="none" stroke="#f85149" stroke-width="1.2"/>
 <text x="129" y="128" fill="#f85149" font-size="11" font-weight="bold" text-anchor="end" font-family="sans-serif">Jan</text>
