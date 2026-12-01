@@ -16,12 +16,12 @@ I'm a DevOps/Site-Reliability Engineer who builds high-performance systems and d
 
 | 🌌 Space/Time(spacetime) | 🌡️ Reading | ❄️ Details | 🌅 Night/Day Illumination |
 | :--- | :---: | :--- | :---: |
-| 🌟 **Today** · Nov 30 | **53 F** | 🌫️ Mist | `7:36a` / `4:20p` |
-| 🟢 **Tuesday** · Dec 1 | `51/45 F` | 🌧️ Light rain | `7:36a` / `4:20p` |
-| ⛄ **Wednesday** · Dec 2 | `49/43 F` | 🌧️ Light rain shower | `7:37a` / `4:20p` |
-| 🕯️ **Thursday** · Dec 3 | `48/40 F` | 🌡️ Overcast  | `7:38a` / `4:19p` |
-| ☀️ **Sun** | ♐ Sagittarius `8°` | **8th House** · Placidus | `Nov 30 · 2:33 PM PST` |
-| 🌙 **Moon** | ♍ Virgo `4°` | **5th House** · 🌗 53% | Last Quarter |
+| 🌟 **Today** · Nov 30 | **50 F** | 🌤️ Partly cloudy | `7:35a` / `4:20p` |
+| 🟢 **Tuesday** · Dec 1 | `48/39 F` | 🌦️ Drizzle | `7:36a` / `4:19p` |
+| ⛄ **Wednesday** · Dec 2 | `47/36 F` | 🌤️ Partly cloudy | `7:38a` / `4:19p` |
+| 🕯️ **Thursday** · Dec 3 | `44/42 F` | 🌦️ Drizzle | `7:39a` / `4:19p` |
+| ☀️ **Sun** | ♐ Sagittarius `8°` | **6th House** · Placidus | `Nov 30 · 6:10 PM PST` |
+| 🌙 **Moon** | ♍ Virgo `6°` | **3rd House** · 🌗 52% | Last Quarter |
 | 🌑 **New Moon** | `Dec 8` | **6th House** ♐ · New cycle, 0% | `4:52p` PST |
 | 🌓 **First Qtr** | `Dec 16` | **8th House** ♓ · Waxing, 50% | `9:43p` PST |
 | 🌕 **Full Moon** | `Dec 23` | **12th House** ♋ · Peak light, 100% | `5:28p` PST |
