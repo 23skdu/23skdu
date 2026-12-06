@@ -16,12 +16,12 @@ I'm a DevOps/Site-Reliability Engineer who builds high-performance systems and d
 
 | 🌌 Space/Time(spacetime) | 🌡️ Reading | ❄️ Details | 🌅 Night/Day Illumination |
 | :--- | :---: | :--- | :---: |
-| 🌟 **Today** · Dec 5 | **46 F** | 🌤️ Partly cloudy | `7:41a` / `4:18p` |
-| 🔔 **Sunday** · Dec 6 | `49/37 F` | 🌤️ Partly cloudy | `7:42a` / `4:18p` |
-| 🔴 **Monday** · Dec 7 | `48/40 F` | 🌤️ Partly cloudy | `7:43a` / `4:17p` |
+| 🌟 **Today** · Dec 5 | **42 F** | 🌤️ Partly cloudy | `7:41a` / `4:18p` |
+| 🔔 **Sunday** · Dec 6 | `50/36 F` | 🌤️ Partly cloudy | `7:42a` / `4:18p` |
+| 🔴 **Monday** · Dec 7 | `49/41 F` | 🌤️ Partly cloudy | `7:43a` / `4:17p` |
 | 🟢 **Tuesday** · Dec 8 | `53/48 F` | 🌦️ Drizzle | `7:44a` / `4:17p` |
-| ☀️ **Sun** | ♐ Sagittarius `13°` | **6th House** · Placidus | `Dec 5 · 4:19 PM PST` |
-| 🌙 **Moon** | ♏ Scorpio `10°` | **6th House** · 🌘 8% | Waning Crescent |
+| ☀️ **Sun** | ♐ Sagittarius `14°` | **5th House** · Placidus | `Dec 5 · 8:18 PM PST` |
+| 🌙 **Moon** | ♏ Scorpio `12°` | **4th House** · 🌘 8% | Waning Crescent |
 | 🌑 **New Moon** | `Dec 8` | **6th House** ♐ · New cycle, 0% | `4:52p` PST |
 | 🌓 **First Qtr** | `Dec 16` | **8th House** ♓ · Waxing, 50% | `9:43p` PST |
 | 🌕 **Full Moon** | `Dec 23` | **12th House** ♋ · Peak light, 100% | `5:28p` PST |
