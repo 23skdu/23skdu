@@ -18,10 +18,10 @@ I'm a DevOps/Site-Reliability Engineer who builds high-performance systems and d
 | :--- | :---: | :--- | :---: |
 | 🌟 **Today** · Dec 7 | **47 F** | 🌤️ Partly cloudy | `7:43a` / `4:17p` |
 | 🟢 **Tuesday** · Dec 8 | `54/48 F` | 🌧️ Rain | `7:44a` / `4:17p` |
-| ⛄ **Wednesday** · Dec 9 | `52/46 F` | 🌦️ Drizzle | `7:45a` / `4:17p` |
+| ⛄ **Wednesday** · Dec 9 | `52/46 F` | 🌧️ Rain | `7:45a` / `4:17p` |
 | 🕯️ **Thursday** · Dec 10 | `56/42 F` | 🌦️ Rain showers | `7:46a` / `4:17p` |
-| ☀️ **Sun** | ♐ Sagittarius `15°` | **10th House** · Placidus | `Dec 7 · 10:39 AM PST` |
-| 🌙 **Moon** | ♐ Sagittarius `1°` | **10th House** · 🌑 1% | New Moon |
+| ☀️ **Sun** | ♐ Sagittarius `15°` | **9th House** · Placidus | `Dec 7 · 12:21 PM PST` |
+| 🌙 **Moon** | ♐ Sagittarius `2°` | **9th House** · 🌑 1% | New Moon |
 | 🌑 **New Moon** | `Dec 8` | **6th House** ♐ · New cycle, 0% | `4:52p` PST |
 | 🌓 **First Qtr** | `Dec 16` | **8th House** ♓ · Waxing, 50% | `9:43p` PST |
 | 🌕 **Full Moon** | `Dec 23` | **12th House** ♋ · Peak light, 100% | `5:28p` PST |
