@@ -16,14 +16,14 @@ I'm a DevOps/Site-Reliability Engineer who builds high-performance systems and d
 
 | 🌌 Space/Time(spacetime) | 🌡️ Reading | ❄️ Details | 🌅 Night/Day Illumination |
 | :--- | :---: | :--- | :---: |
-| 🌟 **Today** · Dec 16 | **40 F** | 🌤️ Partly cloudy | `7:51a` / `4:18p` |
-| 🕯️ **Thursday** · Dec 17 | `49/42 F` | 🌧️ Rain | `7:52a` / `4:18p` |
-| 🦌 **Friday** · Dec 18 | `48/42 F` | 🌧️ Rain | `7:52a` / `4:19p` |
-| 🧣 **Saturday** · Dec 19 | `45/36 F` | 🌨️ Snow | `7:53a` / `4:19p` |
-| ☀️ **Sun** | ♐ Sagittarius `24°` | **12th House** · Placidus | `Dec 16 · 8:48 AM PST` |
-| 🌙 **Moon** | ♓ Pisces `18°` | **2nd House** · 🌓 45% | First Quarter |
+| 🌟 **Today** · Dec 17 | **47 F** | 🌤️ Partly cloudy | `7:52a` / `4:18p` |
+| 🦌 **Friday** · Dec 18 | `48/41 F` | 🌧️ Rain | `7:52a` / `4:19p` |
+| 🧣 **Saturday** · Dec 19 | `41/37 F` | 🌨️ Snow | `7:53a` / `4:19p` |
+| 🔔 **Sunday** · Dec 20 | `40/36 F` | 🌦️ Drizzle | `7:54a` / `4:19p` |
+| ☀️ **Sun** | ♐ Sagittarius `26°` | **7th House** · Placidus | `Dec 17 · 2:51 PM PST` |
+| 🌙 **Moon** | ♈ Aries `4°` | **11th House** · 🌓 57% | First Quarter |
 | 🌑 **New Moon** | `Jan 7` | **9th House** ♑ · New cycle, 0% | `12:24p` PST |
-| 🌓 **First Qtr** | `Dec 16` | **8th House** ♓ · Waxing, 50% | `9:43p` PST |
+| 🌓 **First Qtr** | `Jan 15` | **12th House** ♈ · Waxing, 50% | `12:35p` PST |
 | 🌕 **Full Moon** | `Dec 23` | **12th House** ♋ · Peak light, 100% | `5:28p` PST |
 | 🌗 **Last Qtr** | `Dec 30` | **7th House** ♎ · Release, 50% | `10:59a` PST |
 <!-- weather:end -->
