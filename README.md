@@ -16,12 +16,12 @@ I'm a DevOps/Site-Reliability Engineer who builds high-performance systems and d
 
 | 🌌 Space/Time(spacetime) | 🌡️ Reading | ❄️ Details | 🌅 Night/Day Illumination |
 | :--- | :---: | :--- | :---: |
-| 🌟 **Today** · Dec 21 | **35 F** | 🌤️ Partly cloudy | `7:54a` / `4:20p` |
+| 🌟 **Today** · Dec 21 | **39 F** | 🌤️ Partly cloudy | `7:54a` / `4:20p` |
 | 🟢 **Tuesday** · Dec 22 | `38/31 F` | 🌤️ Partly cloudy | `7:55a` / `4:20p` |
-| ⛄ **Wednesday** · Dec 23 | `38/32 F` | 🌧️ Rain | `7:55a` / `4:21p` |
-| 🕯️ **Thursday** · Dec 24 | `43/38 F` | 🌧️ Rain | `7:56a` / `4:22p` |
-| ☀️ **Sun** | ♐ Sagittarius `29°` | **12th House** · Placidus | `Dec 21 · 8:18 AM PST` |
-| 🌙 **Moon** | ♉ Taurus `26°` | **4th House** · 🌔 92% | Waxing Gibbous |
+| ⛄ **Wednesday** · Dec 23 | `38/33 F` | 🌧️ Rain | `7:55a` / `4:21p` |
+| 🕯️ **Thursday** · Dec 24 | `41/37 F` | 🌧️ Rain | `7:56a` / `4:22p` |
+| ☀️ **Sun** | ♐ Sagittarius `29°` | **9th House** · Placidus | `Dec 21 · 12:17 PM PST` |
+| 🌙 **Moon** | ♉ Taurus `28°` | **2nd House** · 🌔 93% | Waxing Gibbous |
 | 🌑 **New Moon** | `Jan 7` | **9th House** ♑ · New cycle, 0% | `12:24p` PST |
 | 🌓 **First Qtr** | `Jan 15` | **12th House** ♈ · Waxing, 50% | `12:35p` PST |
 | 🌕 **Full Moon** | `Dec 23` | **12th House** ♋ · Peak light, 100% | `5:28p` PST |
