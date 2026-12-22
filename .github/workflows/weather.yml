@@ -1,5 +1,5 @@
 name: Seattle Weather
-'on':
+on:
   schedule:
   - cron: 0 13,14 * * *  # 6am America/Los_Angeles (DST-safe)
   workflow_dispatch: null
