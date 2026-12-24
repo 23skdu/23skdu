@@ -16,12 +16,12 @@ I'm a DevOps/Site-Reliability Engineer who builds high-performance systems and d
 
 | 🌌 Space/Time(spacetime) | 🌡️ Reading | ❄️ Details | 🌅 Night/Day Illumination |
 | :--- | :---: | :--- | :---: |
-| 🌟 **Today** · Dec 23 | **41 F** | 🌤️ Partly cloudy | `7:55a` / `4:21p` |
-| 🕯️ **Thursday** · Dec 24 | `47/40 F` | 🌧️ Rain | `7:56a` / `4:22p` |
-| 🦌 **Friday** · Dec 25 | `47/39 F` | 🌧️ Rain | `7:56a` / `4:22p` |
+| 🌟 **Today** · Dec 23 | **42 F** | 🌤️ Partly cloudy | `7:55a` / `4:21p` |
+| 🕯️ **Thursday** · Dec 24 | `46/40 F` | 🌧️ Rain | `7:56a` / `4:22p` |
+| 🦌 **Friday** · Dec 25 | `46/39 F` | 🌧️ Rain | `7:56a` / `4:22p` |
 | 🧣 **Saturday** · Dec 26 | `44/37 F` | 🌧️ Rain | `7:56a` / `4:23p` |
-| ☀️ **Sun** | ♑ Capricorn `2°` | **9th House** · Placidus | `Dec 23 · 12:19 PM PST` |
-| 🌙 **Moon** | ♊ Gemini `28°` | **3rd House** · 🌕 100% | Full Moon |
+| ☀️ **Sun** | ♑ Capricorn `2°` | **6th House** · Placidus | `Dec 23 · 4:18 PM PST` |
+| 🌙 **Moon** | ♋ Cancer `1°` | **12th House** · 🌕 100% | Full Moon |
 | 🌑 **New Moon** | `Jan 7` | **9th House** ♑ · New cycle, 0% | `12:24p` PST |
 | 🌓 **First Qtr** | `Jan 15` | **12th House** ♈ · Waxing, 50% | `12:35p` PST |
 | 🌕 **Full Moon** | `Dec 23` | **12th House** ♋ · Peak light, 100% | `5:28p` PST |
