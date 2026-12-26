@@ -20,7 +20,7 @@ I'm a DevOps/Site-Reliability Engineer who builds high-performance systems and d
 | 🔔 **Sunday** · Dec 27 | `49/38 F` | 🌦️ Drizzle | `7:56a` / `4:24p` |
 | 🔴 **Monday** · Dec 28 | `45/40 F` | 🌦️ Drizzle | `7:57a` / `4:24p` |
 | 🟢 **Tuesday** · Dec 29 | `46/39 F` | 🌧️ Rain | `7:57a` / `4:25p` |
-| ☀️ **Sun** | ♑ Capricorn `5°` | **9th House** · Placidus | `Dec 26 · 12:11 PM PST` |
+| ☀️ **Sun** | ♑ Capricorn `5°` | **9th House** · Placidus | `Dec 26 · 12:21 PM PST` |
 | 🌙 **Moon** | ♌ Leo `14°` | **5th House** · 🌖 89% | Waning Gibbous |
 | 🌑 **New Moon** | `Jan 7` | **9th House** ♑ · New cycle, 0% | `12:24p` PST |
 | 🌓 **First Qtr** | `Jan 15` | **12th House** ♈ · Waxing, 50% | `12:35p` PST |
