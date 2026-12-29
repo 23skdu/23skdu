@@ -16,12 +16,12 @@ I'm a DevOps/Site-Reliability Engineer who builds high-performance systems and d
 
 | 🌌 Space/Time(spacetime) | 🌡️ Reading | ❄️ Details | 🌅 Night/Day Illumination |
 | :--- | :---: | :--- | :---: |
-| 🌟 **Today** · Dec 29 | **44 F** | 🌦️ Drizzle | `7:57a` / `4:25p` |
-| ⛄ **Wednesday** · Dec 30 | `46/38 F` | 🌧️ Rain | `7:57a` / `4:26p` |
-| 🕯️ **Thursday** · Dec 31 | `42/36 F` | 🌨️ Snow | `7:57a` / `4:27p` |
+| 🌟 **Today** · Dec 29 | **43 F** | 🌤️ Partly cloudy | `7:57a` / `4:25p` |
+| ⛄ **Wednesday** · Dec 30 | `46/39 F` | 🌧️ Rain | `7:57a` / `4:26p` |
+| 🕯️ **Thursday** · Dec 31 | `43/36 F` | 🌦️ Drizzle | `7:57a` / `4:27p` |
 | 🦌 **Friday** · Jan 1 | `41/33 F` | 🌦️ Drizzle | `7:57a` / `4:28p` |
-| ☀️ **Sun** | ♑ Capricorn `7°` | **3rd House** · Placidus | `Dec 29 · 12:44 AM PST` |
-| 🌙 **Moon** | ♍ Virgo `20°` | **12th House** · 🌗 65% | Last Quarter |
+| ☀️ **Sun** | ♑ Capricorn `7°` | **2nd House** · Placidus | `Dec 29 · 4:20 AM PST` |
+| 🌙 **Moon** | ♍ Virgo `22°` | **10th House** · 🌗 64% | Last Quarter |
 | 🌑 **New Moon** | `Jan 7` | **9th House** ♑ · New cycle, 0% | `12:24p` PST |
 | 🌓 **First Qtr** | `Jan 15` | **12th House** ♈ · Waxing, 50% | `12:35p` PST |
 | 🌕 **Full Moon** | `Jan 22` | **8th House** ♌ · Peak light, 100% | `4:17a` PST |
