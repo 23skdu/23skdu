@@ -17,11 +17,11 @@ I'm a DevOps/Site-Reliability Engineer who builds high-performance systems and d
 | 🌌 Space/Time(spacetime) | 🌡️ Reading | ❄️ Details | 🌅 Night/Day Illumination |
 | :--- | :---: | :--- | :---: |
 | 🌟 **Today** · Dec 29 | **43 F** | 🌤️ Partly cloudy | `7:57a` / `4:25p` |
-| ⛄ **Wednesday** · Dec 30 | `46/39 F` | 🌧️ Rain | `7:57a` / `4:26p` |
+| ⛄ **Wednesday** · Dec 30 | `46/37 F` | 🌨️ Snow | `7:57a` / `4:26p` |
 | 🕯️ **Thursday** · Dec 31 | `43/36 F` | 🌦️ Drizzle | `7:57a` / `4:27p` |
 | 🦌 **Friday** · Jan 1 | `41/33 F` | 🌦️ Drizzle | `7:57a` / `4:28p` |
-| ☀️ **Sun** | ♑ Capricorn `7°` | **2nd House** · Placidus | `Dec 29 · 4:20 AM PST` |
-| 🌙 **Moon** | ♍ Virgo `22°` | **10th House** · 🌗 64% | Last Quarter |
+| ☀️ **Sun** | ♑ Capricorn `7°` | **12th House** · Placidus | `Dec 29 · 8:19 AM PST` |
+| 🌙 **Moon** | ♍ Virgo `24°` | **8th House** · 🌗 62% | Last Quarter |
 | 🌑 **New Moon** | `Jan 7` | **9th House** ♑ · New cycle, 0% | `12:24p` PST |
 | 🌓 **First Qtr** | `Jan 15` | **12th House** ♈ · Waxing, 50% | `12:35p` PST |
 | 🌕 **Full Moon** | `Jan 22` | **8th House** ♌ · Peak light, 100% | `4:17a` PST |
