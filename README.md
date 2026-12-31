@@ -16,12 +16,12 @@ I'm a DevOps/Site-Reliability Engineer who builds high-performance systems and d
 
 | 🌌 Space/Time(spacetime) | 🌡️ Reading | ❄️ Details | 🌅 Night/Day Illumination |
 | :--- | :---: | :--- | :---: |
-| 🌟 **Today** · Dec 31 | **40 F** | 🌤️ Partly cloudy | `7:57a` / `4:27p` |
-| 🦌 **Friday** · Jan 1 | `46/36 F` | 🌦️ Drizzle | `7:57a` / `4:28p` |
-| 🧣 **Saturday** · Jan 2 | `43/37 F` | 🌦️ Drizzle | `7:57a` / `4:29p` |
+| 🌟 **Today** · Dec 31 | **38 F** | 🌤️ Partly cloudy | `7:57a` / `4:27p` |
+| 🦌 **Friday** · Jan 1 | `45/36 F` | 🌤️ Partly cloudy | `7:57a` / `4:28p` |
+| 🧣 **Saturday** · Jan 2 | `43/35 F` | 🌦️ Drizzle | `7:57a` / `4:29p` |
 | 🔔 **Sunday** · Jan 3 | `40/36 F` | 🌨️ Snow | `7:57a` / `4:30p` |
-| ☀️ **Sun** | ♑ Capricorn `9°` | **2nd House** · Placidus | `Dec 31 · 4:22 AM PST` |
-| 🌙 **Moon** | ♎ Libra `18°` | **11th House** · 🌗 43% | Last Quarter |
+| ☀️ **Sun** | ♑ Capricorn `10°` | **12th House** · Placidus | `Dec 31 · 8:22 AM PST` |
+| 🌙 **Moon** | ♎ Libra `20°` | **9th House** · 🌗 41% | Last Quarter |
 | 🌑 **New Moon** | `Jan 7` | **9th House** ♑ · New cycle, 0% | `12:24p` PST |
 | 🌓 **First Qtr** | `Jan 15` | **12th House** ♈ · Waxing, 50% | `12:35p` PST |
 | 🌕 **Full Moon** | `Jan 22` | **8th House** ♌ · Peak light, 100% | `4:17a` PST |
