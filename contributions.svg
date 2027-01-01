@@ -13,7 +13,7 @@
     </feMerge>
   </filter>
 </defs>
-<text x="8" y="14" fill="#c9d1d9" font-size="10" font-family="sans-serif">GitHub Contributions · past year · 9560 total</text>
+<text x="8" y="14" fill="#c9d1d9" font-size="10" font-family="sans-serif">GitHub Contributions · past year · 9606 total</text>
 <g filter="url(#glow)">
 <polygon points="60,115 72,118 72,121 60,118" fill="#fff176" stroke="#164020" stroke-width="0.2"/>
 <polygon points="84,115 72,118 72,121 84,118" fill="#fff176" stroke="#164020" stroke-width="0.2"/>
@@ -3258,6 +3258,18 @@
 <polygon points="636,250 648,253 648,256 636,253" fill="#d32f2f" stroke="#164020" stroke-width="0.2"/>
 <polygon points="660,250 648,253 648,256 660,253" fill="#d32f2f" stroke="#164020" stroke-width="0.2"/>
 <polygon points="636,250 648,247 660,250 648,253" fill="#d32f2f" stroke="#164020" stroke-width="0.2"/>
+<polygon points="636,247 648,250 648,253 636,250" fill="#d32f2f" stroke="#164020" stroke-width="0.2"/>
+<polygon points="660,247 648,250 648,253 660,250" fill="#d32f2f" stroke="#164020" stroke-width="0.2"/>
+<polygon points="636,247 648,244 660,247 648,250" fill="#d32f2f" stroke="#164020" stroke-width="0.2"/>
+<polygon points="636,244 648,247 648,250 636,247" fill="#d32f2f" stroke="#164020" stroke-width="0.2"/>
+<polygon points="660,244 648,247 648,250 660,247" fill="#d32f2f" stroke="#164020" stroke-width="0.2"/>
+<polygon points="636,244 648,241 660,244 648,247" fill="#d32f2f" stroke="#164020" stroke-width="0.2"/>
+<polygon points="636,241 648,244 648,247 636,244" fill="#d32f2f" stroke="#164020" stroke-width="0.2"/>
+<polygon points="660,241 648,244 648,247 660,244" fill="#d32f2f" stroke="#164020" stroke-width="0.2"/>
+<polygon points="636,241 648,238 660,241 648,244" fill="#d32f2f" stroke="#164020" stroke-width="0.2"/>
+<polygon points="636,238 648,241 648,244 636,241" fill="#d32f2f" stroke="#164020" stroke-width="0.2"/>
+<polygon points="660,238 648,241 648,244 660,241" fill="#d32f2f" stroke="#164020" stroke-width="0.2"/>
+<polygon points="636,238 648,235 660,238 648,241" fill="#d32f2f" stroke="#164020" stroke-width="0.2"/>
 <polygon points="600,286 612,289 612,292 600,289" fill="#d32f2f" stroke="#164020" stroke-width="0.2"/>
 <polygon points="624,286 612,289 612,292 624,289" fill="#d32f2f" stroke="#164020" stroke-width="0.2"/>
 <polygon points="600,286 612,283 624,286 612,289" fill="#d32f2f" stroke="#164020" stroke-width="0.2"/>
@@ -3535,17 +3547,21 @@
 <line x1="580.9" y1="214.9" x2="575.3" y2="209.3" stroke="#ffdd00" stroke-width="2"/>
 <line x1="588.0" y1="212.0" x2="588.0" y2="204.0" stroke="#ffdd00" stroke-width="2"/>
 <line x1="595.1" y1="214.9" x2="600.7" y2="209.3" stroke="#ffdd00" stroke-width="2"/>
-<circle cx="648" cy="234" r="18" fill="#ff8c00" opacity="0.35"/>
-<circle cx="648" cy="234" r="13" fill="#ffcc00" opacity="0.6"/>
-<circle cx="648" cy="234" r="8" fill="#fff176"/>
-<line x1="658.0" y1="234.0" x2="666.0" y2="234.0" stroke="#ffdd00" stroke-width="2"/>
-<line x1="655.1" y1="241.1" x2="660.7" y2="246.7" stroke="#ffdd00" stroke-width="2"/>
-<line x1="648.0" y1="244.0" x2="648.0" y2="252.0" stroke="#ffdd00" stroke-width="2"/>
-<line x1="640.9" y1="241.1" x2="635.3" y2="246.7" stroke="#ffdd00" stroke-width="2"/>
-<line x1="638.0" y1="234.0" x2="630.0" y2="234.0" stroke="#ffdd00" stroke-width="2"/>
-<line x1="640.9" y1="226.9" x2="635.3" y2="221.3" stroke="#ffdd00" stroke-width="2"/>
-<line x1="648.0" y1="224.0" x2="648.0" y2="216.0" stroke="#ffdd00" stroke-width="2"/>
-<line x1="655.1" y1="226.9" x2="660.7" y2="221.3" stroke="#ffdd00" stroke-width="2"/>
+<circle cx="648" cy="218" r="24" fill="#d32f2f" opacity="0.35"/>
+<circle cx="648" cy="218" r="18" fill="#f4511e" opacity="0.6"/>
+<circle cx="648" cy="218" r="11" fill="#ff9800"/>
+<line x1="664.0" y1="218.0" x2="674.0" y2="218.0" stroke="#ffdd00" stroke-width="2"/>
+<line x1="661.9" y1="226.0" x2="670.5" y2="231.0" stroke="#ffdd00" stroke-width="2"/>
+<line x1="656.0" y1="231.9" x2="661.0" y2="240.5" stroke="#ffdd00" stroke-width="2"/>
+<line x1="648.0" y1="234.0" x2="648.0" y2="244.0" stroke="#ffdd00" stroke-width="2"/>
+<line x1="640.0" y1="231.9" x2="635.0" y2="240.5" stroke="#ffdd00" stroke-width="2"/>
+<line x1="634.1" y1="226.0" x2="625.5" y2="231.0" stroke="#ffdd00" stroke-width="2"/>
+<line x1="632.0" y1="218.0" x2="622.0" y2="218.0" stroke="#ffdd00" stroke-width="2"/>
+<line x1="634.1" y1="210.0" x2="625.5" y2="205.0" stroke="#ffdd00" stroke-width="2"/>
+<line x1="640.0" y1="204.1" x2="635.0" y2="195.5" stroke="#ffdd00" stroke-width="2"/>
+<line x1="648.0" y1="202.0" x2="648.0" y2="192.0" stroke="#ffdd00" stroke-width="2"/>
+<line x1="656.0" y1="204.1" x2="661.0" y2="195.5" stroke="#ffdd00" stroke-width="2"/>
+<line x1="661.9" y1="210.0" x2="670.5" y2="205.0" stroke="#ffdd00" stroke-width="2"/>
 </g>
 <rect x="4" y="303" width="340" height="96" fill="#0d1117" stroke="#30363d" stroke-width="1" rx="4"/>
 <text x="10" y="317" fill="#c9d1d9" font-size="9" font-weight="bold" font-family="sans-serif">Legend</text>
