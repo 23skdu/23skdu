@@ -20,8 +20,8 @@ I'm a DevOps/Site-Reliability Engineer who builds high-performance systems and d
 | 🔔 **Sunday** · Jan 3 | `42/35 F` | 🌧️ Rain | `7:57a` / `4:30p` |
 | 🔴 **Monday** · Jan 4 | `44/35 F` | 🌧️ Rain | `7:57a` / `4:31p` |
 | 🟢 **Tuesday** · Jan 5 | `45/39 F` | 🌧️ Rain | `7:56a` / `4:32p` |
-| ☀️ **Sun** | ♑ Capricorn `12°` | **1st House** · Placidus | `Jan 2 · 7:58 AM PST` |
-| 🌙 **Moon** | ♏ Scorpio `15°` | **10th House** · 🌘 23% | Waning Crescent |
+| ☀️ **Sun** | ♑ Capricorn `12°` | **12th House** · Placidus | `Jan 2 · 8:20 AM PST` |
+| 🌙 **Moon** | ♏ Scorpio `15°` | **9th House** · 🌘 22% | Waning Crescent |
 | 🌑 **New Moon** | `Jan 7` | **9th House** ♑ · New cycle, 0% | `12:24p` PST |
 | 🌓 **First Qtr** | `Jan 15` | **12th House** ♈ · Waxing, 50% | `12:35p` PST |
 | 🌕 **Full Moon** | `Jan 22` | **8th House** ♌ · Peak light, 100% | `4:17a` PST |
